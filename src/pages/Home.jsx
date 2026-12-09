@@ -26,7 +26,7 @@ export default function Home() {
 
       <aside>
         <div className="profile-card">
-          <img className="profile-photo" src="/portrait.svg" width="140" height="140" alt="" />
+          <img className="profile-photo" src="/portrait.JPG" width="140" height="140" alt="" />
           <p className="profile-name">{profile.name}</p>
           <p className="profile-title">{profile.title}</p>
           <p className="profile-institution">{profile.institution}</p>

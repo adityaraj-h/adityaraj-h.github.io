@@ -107,7 +107,7 @@ export const reading = [
     text: "I keep returning to vector search that has to honor filters. The open problem I want to work on is supporting different filters inside one index.",
   },
   {
-    title: "JNatural language Processing",
+    title: "Natural language Processing",
     text: "On the language side, the intent classifier left me with a question production did not answer: how should a system be judged when the query itself is underspecified? Those are the parts of research on evaluating language-model outputs that I want to study.",
   },
 ];
