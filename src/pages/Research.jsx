@@ -91,24 +91,6 @@ export default function Research() {
           ))}
         </section>
       )}
-
-      {shownReading.length > 0 && (
-        <section className="section-card">
-          <h2>What I want to study</h2>
-          {shownReading.map((item) => (
-            <article className="reading-item" key={item.title}>
-              <h3>{item.title}</h3>
-              <p>{item.text}</p>
-            </article>
-          ))}
-          {!terms.length && (
-            <p>
-              The courses I want that degree to rest on are natural language processing, machine learning, and
-              database systems.
-            </p>
-          )}
-        </section>
-      )}
     </div>
   );
 }
