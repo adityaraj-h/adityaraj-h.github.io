@@ -55,7 +55,7 @@ export const manuscripts = [
     id: "baby-manuscript",
     badge: "Manuscript",
     citation:
-      "Honraopatil, A. Wake-up detection for remote baby monitoring. Co-authored manuscript with a researcher at HCMC University of Technology & Engineering.",
+      "We built a vision based Infant Monitoring system using LSTM, MediaPipe and OpenCV. Co-authored manuscript with a researcher at HCMC University of Technology & Engineering",
     details:
       "We trained models to detect when a baby was awake, adapting the model itself rather than only the pipeline around it. An LSTM in Keras recognized motion, MediaPipe tracked the baby, and the Telegram Bot API sent real-time alerts. The model kept mistaking a sleeping baby’s restless movements for waking. Understanding that error is what pulled me into the literature on how sequence models learn from motion, and the collaboration is where I learned to frame a research question, place it in existing work, and write the findings down.",
     tags: ["LSTM", "MediaPipe", "OpenCV", "TensorFlow", "Keras"],
@@ -67,25 +67,25 @@ export const systems = [
     id: "ask-redhat",
     badge: "2024–2026",
     citation:
-      "Ask Red Hat hybrid search. Solr lexical retrieval, vector search, and ML reranking in production.",
+      "Ask Red Hat hybrid search retrieval system: Solr lexical retrieval, vector search, and ML reranking in production.",
     details:
-      "I designed the hybrid retrieval pipeline behind Ask Red Hat and enabled vector search plus an ML reranking microservice on the existing Solr stack. Profiling the pipeline stage by stage cut median latency for complex queries from 3.5s to 1.75s. I also built a Locust suite for latency and throughput under production-scale traffic, and a REST Assured API automation suite in Java 17/20 for the search services. Red Hat showcased Ask Red Hat at its 2025 Summit.",
+      "We designed the hybrid retrieval pipeline behind Ask Red Hat and enabled vector search plus an ML reranking microservice on the existing Solr stack. Profiling the pipeline stage by stage cut median latency for complex queries from 3.5s to 1.75s. I also built a Locust suite for latency and throughput under production-scale traffic. Red Hat showcased Ask Red Hat at its 2025 Summit.",
     tags: ["Apache Solr", "Vector search", "Java", "Locust", "REST Assured"],
   },
   {
     id: "intent",
     badge: "2024–2026",
     citation:
-      "Query intent detection. Fine-tuning a compact transformer on limited labels, evaluated on real queries.",
+      "Query intent detection: Fine-tuning a compact transformer on limited labels, evaluated on real queries.",
     details:
-      "I led the machine-learning work for our query-intent service. Labeled data was scarce, so I proposed fine-tuning a compact transformer end to end. Remembering how the in-car detector had failed outside its benchmark, I built evaluation sets from real user queries and tracked relevance across model versions. The classifier improved measurably. I still want to know why full fine-tuning held up on so little data, and whether weaker forms of supervision could replace manual labels.",
+      "I led the machine-learning work for our query-intent service. Labeled data was scarce, so I proposed fine-tuning a compact transformer end to end. I built evaluation sets from real user queries and tracked relevance across model versions. The classifier improved measurably. The research to know why full fine-tuning held up on so little data, and whether weaker forms of supervision could replace manual labels is currently ongoing.",
     tags: ["Transformers", "Evaluation", "Intent detection"],
   },
   {
     id: "search-service",
     badge: "Undergraduate",
     citation:
-      "Data management and retrieval service. A Spring Boot search service indexed with Apache Solr.",
+      "Data management and retrieval service: A Spring Boot search service indexed with Apache Solr.",
     details:
       "I integrated Apache Solr so the service could index and retrieve data about 100 times faster than the traditional database path it replaced. The Spring Boot application handles bulk CRUD through REST endpoints, following MVC and inversion of control, with MySQL underneath and raw SQL through MyBatis so the data access is not tied to one engine.",
     tags: ["Java", "Spring Boot", "MySQL", "Apache Solr", "MyBatis"],
@@ -94,21 +94,21 @@ export const systems = [
     id: "driver",
     badge: "Undergraduate",
     citation:
-      "In-car phone-use detection. YOLOv3 and face recognition, adapted to a windshield camera.",
+      "In-car phone-use detection: YOLOv3 and face recognition, adapted to a windshield camera.",
     details:
-      "We paired a YOLOv3 model pretrained on COCO, to detect phones, with the face_recognition library, to identify the driver. It held up on early test images and fell apart in the car: backlight from the windshield, glare on the phone, and a steep dashboard angle that looks nothing like COCO. We corrected brightness and contrast with OpenCV before each frame reached the detector, and retuned the confidence threshold on footage we recorded in different light. The lesson I kept is that a benchmark says little about the environment a model is actually deployed in.",
+      "We paired a YOLOv3 model pretrained on COCO, to detect phones, with the face_recognition library, to identify the driver. It held up on early test images and fell apart in the car: backlight from the windshield, glare on the phone, and a steep dashboard angle that looks nothing like COCO. We corrected brightness and contrast with OpenCV before each frame reached the detector, and retuned the confidence threshold on footage we recorded in different light.",
     tags: ["YOLOv3", "OpenCV", "face_recognition"],
   },
 ];
 
 export const reading = [
   {
-    title: "Filtered nearest-neighbor search",
-    text: "I keep returning to vector search that has to honor filters. The Joint Attribute Graph index is a single graph-based index that stays robust for filtered nearest-neighbor search across filter types and selectivities. The open problem I want to work on is supporting different filters inside one index. This is the line of work I associate with Prof. Laxman Dhulipala.",
+    title: "Vector Search andRetrieval",
+    text: "I keep returning to vector search that has to honor filters. The open problem I want to work on is supporting different filters inside one index.",
   },
   {
-    title: "Judging answers to underspecified queries",
-    text: "On the language side, the intent classifier left me with a question production did not answer: how should a system be judged when the query itself is underspecified? That is the part of Prof. Mohit Iyyer’s research on evaluating language-model outputs that I want to study.",
+    title: "JNatural language Processing",
+    text: "On the language side, the intent classifier left me with a question production did not answer: how should a system be judged when the query itself is underspecified? Those are the parts of research on evaluating language-model outputs that I want to study.",
   },
 ];
 
@@ -135,7 +135,7 @@ export const roles = [
     ],
   },
   {
-    title: "Software Development Engineer in Test I",
+    title: "Software Development Engineer I",
     org: "Red Hat",
     place: "Pune, India",
     dates: "Jun. 2024 – Mar. 2026",
@@ -165,7 +165,7 @@ export const education = {
   degree: "Bachelor of Technology in Computer Engineering",
   school: "Vishwakarma Institute of Technology",
   place: "Pune, India",
-  dates: "May 2024",
+  dates: "Sept 2020 - May 2024",
 };
 
 export const skillGroups = [
@@ -212,7 +212,7 @@ export const skillGroups = [
   },
   {
     label: "Data science & ML",
-    items: ["TensorFlow", "Keras", "scikit-learn", "OpenCV", "FastAPI"],
+    items: ["TensorFlow", "Keras", "PyTorch", "scikit-learn", "OpenCV", "FastAPI"],
   },
 ];
 
@@ -239,14 +239,12 @@ export const courses = {
 
 export const teaching = [
   {
-    title: "Algorithms",
+    title: "Algorithms guest lecture",
     meta: "Vishwakarma Institute of Technology, Pune · Guest lecture",
-    text: "After I took Prof. Pushkar Joglekar’s Algorithms course, I was invited to give an introductory lecture on the subject to the following batch.",
   },
   {
-    title: "Interns I trained",
-    meta: "Mentoring during college",
-    text: "Prof. Joglekar and Prof. Jaybhaye widened what I could reach by opening doors rather than handing me a path. With the interns I trained, I tried to do the same. I asked questions that pointed toward a solution, so each person could find their own next step.",
+    title: "Web Development",
+    meta: "Sangam India · Internship mentor",
   },
 ];
 

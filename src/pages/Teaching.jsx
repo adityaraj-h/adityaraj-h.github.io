@@ -10,9 +10,7 @@ export default function Teaching() {
     <div className="fade-in">
       <h1>Teaching</h1>
       <p className="lede">
-        I have not been a university teaching assistant. The teaching I have done is smaller than that, and it is
-        the part of this work I want to grow. At a master’s program I hope to assist a course and to mentor
-        students who are still finding their footing, the way my own mentors did.
+        I enjoy breaking down difficult concepts and explaining them in a way that is easy to understand. These are my teaching experiences.  
       </p>
       <section className="section-card">
         <ul className="teaching-list">
