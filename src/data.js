@@ -99,15 +99,6 @@ export const systems = [
       "We paired a YOLOv3 model pretrained on COCO, to detect phones, with the face_recognition library, to identify the driver. It held up on early test images and fell apart in the car: backlight from the windshield, glare on the phone, and a steep dashboard angle that looks nothing like COCO. We corrected brightness and contrast with OpenCV before each frame reached the detector, and retuned the confidence threshold on footage we recorded in different light. The lesson I kept is that a benchmark says little about the environment a model is actually deployed in.",
     tags: ["YOLOv3", "OpenCV", "face_recognition"],
   },
-  {
-    id: "appointments",
-    badge: "Freelance",
-    citation:
-      "Appointment system for a school for neurodivergent students. Built during college and still in use.",
-    details:
-      "Alongside coursework I built web applications for freelance clients, starting in my first year. One of them is an appointment system for a school for neurodivergent students. It is still in use. Questions from that work are what led me to Prof. Jaybhaye, who later recommended me to Sangam India.",
-    tags: ["Web applications"],
-  },
 ];
 
 export const reading = [
