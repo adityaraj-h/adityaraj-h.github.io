@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Adityaraj Honraopatil</title>
+    <meta
+      name="description"
+      content="Adityaraj Honraopatil is a software engineer working on hybrid search, retrieval systems, and data infrastructure."
+    />
+    <meta name="theme-color" content="#1a7a6d" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,500;0,8..60,700;0,8..60,800;1,8..60,500&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root { --accent-base: #1a7a6d; }
+    </style>
+    <script>
+      (function () {
+        var params = new URLSearchParams(location.search);
+        var queryTheme = params.get("theme");
+        var saved = localStorage.getItem("theme");
+        var theme = queryTheme === "dark" || queryTheme === "light"
+          ? queryTheme
+          : saved;
+        if (!theme && window.matchMedia("(prefers-color-scheme: dark)").matches) {
+          theme = "dark";
+        }
+        if (theme) {
+          document.documentElement.setAttribute("data-bs-theme", theme);
+          if (queryTheme === "dark" || queryTheme === "light") {
+            localStorage.setItem("theme", theme);
+          }
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
