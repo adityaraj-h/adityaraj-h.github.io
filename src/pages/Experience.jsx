@@ -10,8 +10,10 @@ export default function Experience() {
     <div className="fade-in">
       <h1>Experience</h1>
       <p className="lede">
-        Two and a half years of backend development and data engineering, most of it on search, retrieval, and the
-        pipelines that feed them. Before Red Hat I spent my final year of college as a full-stack intern.
+        I am a Software Engineer specializing in backend development, search engineering and Data. 
+        I currently work at IBM with the Data & AI team, where I build full-stack AI-powered applications that 
+        solve critical business problems. My work spans from architecting large-scale enterprise data pipelines 
+        in Snowflake to developing and deploying enterprise-grade AI assistants powered by Large Language Models.   
       </p>
 
       <section className="section-card">

@@ -61,9 +61,6 @@ export default function Research() {
     <div className="fade-in">
       <h1>Research</h1>
       <p className="lede">
-        Most of what I have done so far sits inside production search systems and a few projects from college.
-        I have one co-authored manuscript. The questions I want a graduate program for are the ones those systems
-        left open: filtered vector search, and how to judge a model when the query is underspecified.
       </p>
 
       <input
@@ -79,7 +76,7 @@ export default function Research() {
 
       {shownManuscripts.length > 0 && (
         <section className="section-card">
-          <h2>Manuscript</h2>
+          <h2>Vision based Infant Monitoring</h2>
           {shownManuscripts.map((item) => (
             <Entry key={item.id} item={item} />
           ))}
@@ -88,7 +85,7 @@ export default function Research() {
 
       {shownSystems.length > 0 && (
         <section className="section-card">
-          <h2>Selected systems</h2>
+          <h2>Search and Retrieval</h2>
           {shownSystems.map((item) => (
             <Entry key={item.id} item={item} />
           ))}
