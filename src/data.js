@@ -19,7 +19,9 @@ export const profile = {
 };
 
 export const bio = [
-  "I am a Software Development Engineer II at IBM in Pune. At Red Hat I designed Ask Red Hat’s hybrid search and halved latency on complex queries from 3.5s to 1.75s, shown at Summit 2025. A B.Tech. at VIT Pune, an in-car detector, and a baby-monitoring manuscript taught me that benchmarks rarely match deployment. I am applying for the thesis-option M.S. at the University of Maryland, then a Ph.D. in information retrieval.",
+  "I am a Software Development Engineer II at IBM in Pune where I work on AI Infra and Data Systems. I completed my B.Tech in Computer Science from VIT, Pune. During my time at Red Hat I designed Ask Red Hat’s hybrid search and halved latency on complex queries which was shown at Summit 2025. My goal is to build AI systems for fast retrieval and complex query processing using vector search and natural language processing.",
+  "Vector Search and Retrieval: Broadly, I want to build retrieval systems that treat filters, keywords and vectors as one design problem rather than separate stages, so that search holds up under the conditions real users bring. The open problem I want to work on is supporting different filters inside one index.",
+  "Natural language Processing: Understanding what a query means is the first step in retrieving the right results for it.On the language side, the intent classifier left me with a question production did not answer: how should a system be judged when the query itself is underspecified? Those are the parts of research on evaluating language-model outputs that I want to study.",
 ];
 
 export const news = [
@@ -103,7 +105,7 @@ export const systems = [
 
 export const reading = [
   {
-    title: "Vector Search andRetrieval",
+    title: "Vector Search and Retrieval",
     text: "I keep returning to vector search that has to honor filters. The open problem I want to work on is supporting different filters inside one index.",
   },
   {
@@ -239,7 +241,7 @@ export const courses = {
 
 export const teaching = [
   {
-    title: "Algorithms guest lecture",
+    title: "Algorithms",
     meta: "Vishwakarma Institute of Technology, Pune · Guest lecture",
   },
   {

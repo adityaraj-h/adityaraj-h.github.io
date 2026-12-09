@@ -2,6 +2,19 @@ import { useEffect } from "react";
 import { bio, news, profile } from "../data";
 import { Icon } from "../components/Icons";
 
+const bioLabels = ["Vector Search and Retrieval", "Natural language Processing"];
+
+function BioParagraph({ text }) {
+  const label = bioLabels.find((item) => text.startsWith(`${item}:`));
+  if (!label) return <p>{text}</p>;
+  return (
+    <p>
+      <strong>{label}:</strong>
+      {text.slice(label.length + 1)}
+    </p>
+  );
+}
+
 export default function Home() {
   useEffect(() => {
     document.title = `${profile.name}`;
@@ -13,7 +26,7 @@ export default function Home() {
         <h1 className="home-hero">{profile.name}</h1>
         <p className="home-hero-sub">{profile.tagline}</p>
         {bio.map((paragraph) => (
-          <p key={paragraph.slice(0, 32)}>{paragraph}</p>
+          <BioParagraph key={paragraph.slice(0, 32)} text={paragraph} />
         ))}
         <div className="chip-container">
           {profile.interests.map((interest) => (
