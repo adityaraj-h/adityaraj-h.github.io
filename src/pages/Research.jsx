@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { manuscripts, profile, reading, systems } from "../data";
+import { manuscripts, profile, reading, systems, proj } from "../data";
 
 function Entry({ item }) {
   const [open, setOpen] = useState(false);
@@ -50,6 +50,7 @@ export default function Research() {
 
   const shownManuscripts = manuscripts.filter(matches);
   const shownSystems = systems.filter(matches);
+  const shownProjects = proj.filter(matches);
   const shownReading = reading.filter((item) => {
     if (!terms.length) return true;
     const haystack = `${item.title} ${item.text}`.toLowerCase();
@@ -87,6 +88,14 @@ export default function Research() {
         <section className="section-card">
           <h2>Search and Retrieval</h2>
           {shownSystems.map((item) => (
+            <Entry key={item.id} item={item} />
+          ))}
+        </section>
+      )}
+      {shownProjects.length > 0 && (
+        <section className="section-card">
+          <h2>Object detection & face recognition</h2>
+          {shownProjects.map((item) => (
             <Entry key={item.id} item={item} />
           ))}
         </section>

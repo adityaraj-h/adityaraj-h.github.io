@@ -165,7 +165,7 @@ export default function SiteChrome({ children }) {
               navigate("/");
             }}
           >
-            <img src="/favicon.svg" width="24" height="24" alt="" />
+            <img src="/portrait.JPG" width="24" height="24" alt="" />
             {profile.name}
           </a>
           <button

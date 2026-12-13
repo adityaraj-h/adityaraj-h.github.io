@@ -19,31 +19,31 @@ export const profile = {
 };
 
 export const bio = [
-  "I am a Software Development Engineer II at IBM in Pune where I work on AI Infra and Data Systems. I completed my B.Tech in Computer Science from VIT, Pune. During my time at Red Hat I designed Ask Red Hat’s hybrid search and halved latency on complex queries which was shown at Summit 2025. My goal is to build AI systems for fast retrieval and complex query processing using vector search and natural language processing.",
-  "Vector Search and Retrieval: Broadly, I want to build retrieval systems that treat filters, keywords and vectors as one design problem rather than separate stages, so that search holds up under the conditions real users bring. The open problem I want to work on is supporting different filters inside one index.",
-  "Natural language Processing: Understanding what a query means is the first step in retrieving the right results for it.On the language side, the intent classifier left me with a question production did not answer: how should a system be judged when the query itself is underspecified? Those are the parts of research on evaluating language-model outputs that I want to study.",
+  "I am a developer at IBM in Pune where I work on AI Infra and Data Systems. I completed my B.Tech in Computer Science from VIT, Pune. During my time at Red Hat I designed hybrid search solution for AI agents and halved latency on complex queries. My goal is to build AI systems for fast retrieval and complex query processing using vector search and natural language processing.",
+  "Vector Search and Retrieval: The open problem I want to work on is to build retrieval systems that treat filters, keywords and vectors as one design problem rather than separate stages, so that search holds up under the conditions real users bring.",
+  "Natural language Processing: Understanding what a query means is the first step in retrieving the right results for it. My work with the intent classifier left me with a question: how should a system be judged when the query itself is underspecified? Those are the parts of research on evaluating language-model outputs that I want to study.",
 ];
 
 export const news = [
   {
     date: "October 2026",
     headline:
-      "Joined IBM as a Software Development Engineer II, continuing the Red Hat data and AI work through the transition. Building an enterprise AI assistant with MCP servers, and pipelines on Snowflake, dbt, and Fivetran.",
+      "Joined IBM as SDE II. Building enterprise AI assistants with MCP servers, and pipelines on Snowflake, dbt, and Fivetran.",
   },
   {
     date: "April 2026",
     headline:
-      "Started as a Software Development Engineer II on Red Hat’s Data & AI team. Built Apache Airflow DAGs in Astro to ingest go-to-market data from AWS S3, with quality checks in ValidX, and integrated a Gemini and FastAPI prototype into enterprise workflows.",
+      "Started as SDE II on Red Hat’s Data & AI team. Built DAGs in Astro to ingest go-to-market data from AWS S3, quality checks in ValidX, and integrated AI assistants into enterprise workflows.",
   },
   {
     date: "2025",
     headline:
-      "Ask Red Hat, whose hybrid search pipeline I designed, was showcased at Red Hat Summit 2025.",
+      "Ask Red Hat, the Red Hat AI agent whose hybrid search pipeline I designed, was showcased at Red Hat Summit 2025.",
   },
   {
     date: "June 2024",
     headline:
-      "Joined Red Hat as a Software Development Engineer in Test, working on the search services behind Ask Red Hat.",
+      "Joined Red Hat as a Software Development Engineer, worked on Apache Solr search services, vector reranking and intent detection.",
   },
   {
     date: "May 2024",
@@ -55,7 +55,7 @@ export const news = [
 export const manuscripts = [
   {
     id: "baby-manuscript",
-    badge: "Manuscript",
+    badge: "Undergrad research",
     citation:
       "We built a vision based Infant Monitoring system using LSTM, MediaPipe and OpenCV. Co-authored manuscript with a researcher at HCMC University of Technology & Engineering",
     details:
@@ -67,7 +67,7 @@ export const manuscripts = [
 export const systems = [
   {
     id: "ask-redhat",
-    badge: "2024–2026",
+    badge: "Red Hat Search",
     citation:
       "Ask Red Hat hybrid search retrieval system: Solr lexical retrieval, vector search, and ML reranking in production.",
     details:
@@ -76,7 +76,7 @@ export const systems = [
   },
   {
     id: "intent",
-    badge: "2024–2026",
+    badge: "Red Hat ML",
     citation:
       "Query intent detection: Fine-tuning a compact transformer on limited labels, evaluated on real queries.",
     details:
@@ -85,20 +85,23 @@ export const systems = [
   },
   {
     id: "search-service",
-    badge: "Undergraduate",
+    badge: "individual project",
     citation:
       "Data management and retrieval service: A Spring Boot search service indexed with Apache Solr.",
     details:
       "I integrated Apache Solr so the service could index and retrieve data about 100 times faster than the traditional database path it replaced. The Spring Boot application handles bulk CRUD through REST endpoints, following MVC and inversion of control, with MySQL underneath and raw SQL through MyBatis so the data access is not tied to one engine.",
     tags: ["Java", "Spring Boot", "MySQL", "Apache Solr", "MyBatis"],
   },
+];
+
+export const proj=[
   {
     id: "driver",
-    badge: "Undergraduate",
+    badge: "Undergrad research",
     citation:
-      "In-car phone-use detection: YOLOv3 and face recognition, adapted to a windshield camera.",
+      "In-car phone-use detection: YOLOv3 and face recognition, re-tuned confidence threshold.",
     details:
-      "We paired a YOLOv3 model pretrained on COCO, to detect phones, with the face_recognition library, to identify the driver. It held up on early test images and fell apart in the car: backlight from the windshield, glare on the phone, and a steep dashboard angle that looks nothing like COCO. We corrected brightness and contrast with OpenCV before each frame reached the detector, and retuned the confidence threshold on footage we recorded in different light.",
+      "We paired a YOLOv3 model pretrained on COCO, to detect phones, with the face_recognition library, to identify the driver. It held up on early test images and fell apart in the car: backlight from the windshield, glare on the phone, and a steep dashboard angle that looks nothing like general COCO images. We corrected brightness and contrast with OpenCV before each frame reached the detector, and retuned the confidence threshold on footage we recorded in different light.",
     tags: ["YOLOv3", "OpenCV", "face_recognition"],
   },
 ];
